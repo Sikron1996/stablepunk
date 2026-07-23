@@ -7,8 +7,8 @@ window.STABLE_PUNKS_CONFIG = {
     rpcUrls: ["https://rpc.stable.xyz"],
     blockExplorerUrls: ["https://stablescan.xyz"]
   },
-  nftContract: "0x0049bf8b64114fd28c75e6c777edad40ad3cbe9a",
-  spunkToken: "0xc9c05bf105346379f201b41100d166f76a4f0e94",
+  nftContract: "0x0049Bf8b64114fD28c75E6C77deDaD40aD3CbE9a",
+  spunkToken: "0xc9c05bF105346379f201b41100d166f76a4F0E94",
   maxSupply: 10000,
   priceNative: "0.5",
   rewardPerNft: 1000,
